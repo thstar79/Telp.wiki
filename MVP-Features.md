@@ -2,7 +2,7 @@
 
 # MVP Feature List
 ***
-Input, a Medium clone, is a website for users to share brief thoughts relating to video games, engage in light discussion, post comments.
+Telp, a yelp clone, is a website for users to share brief thoughts relating to restaurants, company, whatever.
 ***
 ## **MVP List**
 ---------------
@@ -10,31 +10,16 @@ Input, a Medium clone, is a website for users to share brief thoughts relating t
 > ***
 >  * Users can sign up, log in, and log out.
 >  * Users can use a demo log in to try the site.
->  * Users can't use certain features without logging in (like following and posting posts).
->  * Logged in users are directed to their profile page which displays their followee's stories.
->  * Logged out users are directed to a page displaying several recent stories.
-> ### 1. Stories
-> ***
->  * Users can write stories
->  * Users can edit stories
->  * Users can delete stories
+>  * Users can't use certain features without logging in.
 
-> ### 2. Commenting on stories
+> ### 1. Business
 > ***
->  * Users can comment on a story
->  * Users can edit & delete a comment on a story
->  * all comments can be viewed on a story
-> ### 3. Follows and feed
-> ***
->  * Users can follow other users and add their new contents to their "feed"
+>  * Users can register their businesses.
+>  * Users can edit businesses.
+>  * Users can delete businesses.
 
-> ### 4. Likes ( Coins)
+> ### 2. Writing reviews on business
 > ***
->  * Users can give "Coins" (likes) MAX 50 times
-> ### 5. Bonus: Topics/categories
-> ***
->  * Users can select topics and categories to attach to their stories
->  * smart complete will select from a preset list of topics with # of stories published relating to specific topic.
-> ### 6. Bonus: Bookmarks
-> ***
->  * Users can save stories to view for later
+>  * Users can write a review on a business.
+>  * Users can edit & delete a reviews on a business.
+>  * all reviews can be viewed on a business detail page.
